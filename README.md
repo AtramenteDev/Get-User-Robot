@@ -64,7 +64,7 @@
 
 ## 📄 License
 
-© 2025 Get User Robot » All rights reserved.  
+© 2026 Get User Robot » All rights reserved.  
 Copying, distribution, or use of any part of this project without explicit permission is strictly prohibited.
 
 ---
